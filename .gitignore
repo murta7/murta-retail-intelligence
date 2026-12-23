@@ -1,0 +1,15 @@
+﻿# Power BI temporary and local files
+*.pbix.lock
+*.pbit
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Power BI cache and backup artifacts
+.cache/
+*.bak
+*.tmp
+
+# Editor and operating system files
+.vscode/
+.idea/
